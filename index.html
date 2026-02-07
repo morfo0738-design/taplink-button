@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Записаться</title>
+
+<style>
+body {
+  margin: 0;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* КНОПКА */
+.button {
+  position: relative;
+  width: 320px;
+  height: 64px;
+  background: #7b2d3b; /* бордовый */
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* БЛИК */
+.button::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -40%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  animation: shine 3s infinite;
+}
+
+/* АНИМАЦИЯ */
+@keyframes shine {
+  0% {
+    left: -40%;
+  }
+  60% {
+    left: 120%;
+  }
+  100% {
+    left: 120%;
+  }
+}
+</style>
+</head>
+
+<body>
+  <a class="button" href="https://t.me/Angelstylisthair" target="_blank">
+    
+    Записаться
+  </a>
+</body>
+</html>
